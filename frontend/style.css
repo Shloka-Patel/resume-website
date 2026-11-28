@@ -1,0 +1,187 @@
+
+/* 1. Reset default browser styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. General website styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FAF5FF;  /* Soft lavender */
+    color: #3B3048;             /* Dark purple-grey text */
+    line-height: 1.7;
+}
+
+/* 3. Header section */
+header {
+    background: linear-gradient(135deg, #4C1D95, #86198F);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #F3E8FF;
+    margin-bottom: 8px;
+}
+
+/* 4. Social media links */
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-block;
+    background-color: #7C3AED;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    margin: 5px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #BE185D;  /* Dark pink on hover */
+}
+
+/* 5. Visitor counter */
+.visitor-counter {
+    display: inline-block;
+    background-color: #581C87;
+    border: 1px solid #EC4899;
+    padding: 12px 24px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.visitor-counter p {
+    margin: 0;
+}
+
+#visitor-count {
+    color: #F9A8D4;            /* Soft pink counter */
+    font-weight: bold;
+}
+
+/* 6. Main content container */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* 7. Resume sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(76, 29, 149, 0.08);
+}
+
+section h2 {
+    color: #6B21A8;
+    font-size: 25px;
+    border-bottom: 2px solid #EC4899;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+}
+
+section h3 {
+    color: #4C1D95;
+    font-size: 18px;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+/* 8. Project cards */
+.project-card {
+    background-color: #FAF5FF;
+    border-left: 4px solid #EC4899;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+
+.tech-stack {
+    color: #7C3AED;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.project-card a {
+    color: #7C3AED;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-card a:hover {
+    color: #BE185D;
+    text-decoration: underline;
+}
+
+/* 9. Bulleted lists */
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li::marker {
+    color: #EC4899;             /* Pink bullet points */
+}
+
+/* 10. Footer */
+footer {
+    background: linear-gradient(135deg, #4C1D95, #86198F);
+    color: #F3E8FF;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* 11. Responsive design for mobile devices */
+@media (max-width: 600px) {
+
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+}
